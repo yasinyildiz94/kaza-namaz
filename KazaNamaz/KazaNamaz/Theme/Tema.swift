@@ -27,6 +27,11 @@ enum Tema {
     static let basari = Color(red: 0.22, green: 0.48, blue: 0.38)
     static let uyari = Color(red: 0.68, green: 0.38, blue: 0.44)
 
+    // Hayız takvimi
+    static let hayiz = Color(red: 0.78, green: 0.28, blue: 0.32)
+    static let temiz = Color(red: 0.28, green: 0.48, blue: 0.78)
+    static let nifas = Color(red: 0.58, green: 0.32, blue: 0.62)
+
     // Eski isimler (geriye uyumluluk)
     static let kart = yuzey
     static let soluk = metinSoluk

@@ -9,6 +9,6 @@ struct KazaNamazApp: App {
                 .preferredColorScheme(.light)
                 .tint(Tema.vurgu)
         }
-        .modelContainer(for: [KazaBorcu.self, NotKaydi.self, IslemKaydi.self])
+        .modelContainer(for: [KazaBorcu.self, NotKaydi.self, IslemKaydi.self, GunDurumu.self])
     }
 }

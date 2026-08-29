@@ -62,6 +62,7 @@ enum BorcServisi {
         if notlariDaSil, let notlar = try? context.fetch(FetchDescriptor<NotKaydi>()) {
             for not in notlar { context.delete(not) }
         }
+        HayizServisi.temizle(context: context)
         try? context.save()
     }
 }

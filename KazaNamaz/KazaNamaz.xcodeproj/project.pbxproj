@@ -28,6 +28,11 @@
 		8D60C38A25B34F81A4829D9B /* TemaBilesenleri.swift in Sources */ = {isa = PBXBuildFile; fileRef = B47BA05DBEF346389D7BF0BB /* TemaBilesenleri.swift */; };
 		229658D4555D4C529FB89C43 /* AyarlarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08EC48AF40041FA980482BD /* AyarlarView.swift */; };
 		9C15428054BB40B9B622EE97 /* TopluKildimView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5B18DBBFE9409EAFC4664F /* TopluKildimView.swift */; };
+		E0DD267203734C1FB7433124 /* Cinsiyet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C95F73780F37435A8EE486D9 /* Cinsiyet.swift */; };
+		B47C704C4CE94C5D842A4228 /* GunTuru.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C6309545D4747ADBF95E3D9 /* GunTuru.swift */; };
+		7EEF3792875D42D0AF4B6C64 /* GunDurumu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 794857EEF8A84C6FA4305341 /* GunDurumu.swift */; };
+		DE067C5F47CF4EC8A7B19126 /* HayizServisi.swift in Sources */ = {isa = PBXBuildFile; fileRef = 682D9134926443ECA8D542E7 /* HayizServisi.swift */; };
+		CA8DCC3D9E504AECA71BF8A5 /* HayizTakvimView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C5192D23F54F0D897CDB3A /* HayizTakvimView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -54,6 +59,11 @@
 		B47BA05DBEF346389D7BF0BB /* TemaBilesenleri.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemaBilesenleri.swift; sourceTree = "<group>"; };
 		F08EC48AF40041FA980482BD /* AyarlarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AyarlarView.swift; sourceTree = "<group>"; };
 		2B5B18DBBFE9409EAFC4664F /* TopluKildimView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopluKildimView.swift; sourceTree = "<group>"; };
+		C95F73780F37435A8EE486D9 /* Cinsiyet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cinsiyet.swift; sourceTree = "<group>"; };
+		1C6309545D4747ADBF95E3D9 /* GunTuru.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GunTuru.swift; sourceTree = "<group>"; };
+		794857EEF8A84C6FA4305341 /* GunDurumu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GunDurumu.swift; sourceTree = "<group>"; };
+		682D9134926443ECA8D542E7 /* HayizServisi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HayizServisi.swift; sourceTree = "<group>"; };
+		55C5192D23F54F0D897CDB3A /* HayizTakvimView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HayizTakvimView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -81,6 +91,12 @@
 				84F77720496E4518B5D432AA /* KazaBorcu.swift */,
 				437BDDE2C3844E888F4BFEC8 /* NotKaydi.swift */,
 				A885757605544134B107DBD1 /* IslemKaydi.swift */,
+			
+				C95F73780F37435A8EE486D9 /* Cinsiyet.swift */,
+			
+				1C6309545D4747ADBF95E3D9 /* GunTuru.swift */,
+			
+				794857EEF8A84C6FA4305341 /* GunDurumu.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -99,6 +115,8 @@
 			isa = PBXGroup;
 			children = (
 				9AF7BB75D1A54F968B64F8E8 /* BorcServisi.swift */,
+			
+				682D9134926443ECA8D542E7 /* HayizServisi.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -123,6 +141,8 @@
 				F08EC48AF40041FA980482BD /* AyarlarView.swift */,
 			
 				2B5B18DBBFE9409EAFC4664F /* TopluKildimView.swift */,
+			
+				55C5192D23F54F0D897CDB3A /* HayizTakvimView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -239,6 +259,16 @@
 				229658D4555D4C529FB89C43 /* AyarlarView.swift in Sources */,
 			
 				9C15428054BB40B9B622EE97 /* TopluKildimView.swift in Sources */,
+			
+				E0DD267203734C1FB7433124 /* Cinsiyet.swift in Sources */,
+			
+				B47C704C4CE94C5D842A4228 /* GunTuru.swift in Sources */,
+			
+				7EEF3792875D42D0AF4B6C64 /* GunDurumu.swift in Sources */,
+			
+				DE067C5F47CF4EC8A7B19126 /* HayizServisi.swift in Sources */,
+			
+				CA8DCC3D9E504AECA71BF8A5 /* HayizTakvimView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
