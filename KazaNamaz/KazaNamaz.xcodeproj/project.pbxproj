@@ -1,0 +1,346 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		70077D93658944B3BB57A23F /* KazaNamazApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1102D3FA7B0347C3B5DD9E81 /* KazaNamazApp.swift */; };
+		5D68A38A7D024E10B1D71C93 /* Vakit.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5B4FCD103E846B9BD990CA1 /* Vakit.swift */; };
+		6F7713DFE7D642F4B2202201 /* KazaBorcu.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F77720496E4518B5D432AA /* KazaBorcu.swift */; };
+		79E1996CA0384EFFBE6EDD31 /* NotKaydi.swift in Sources */ = {isa = PBXBuildFile; fileRef = 437BDDE2C3844E888F4BFEC8 /* NotKaydi.swift */; };
+		9FB2462649774D64805AC909 /* IslemKaydi.swift in Sources */ = {isa = PBXBuildFile; fileRef = A885757605544134B107DBD1 /* IslemKaydi.swift */; };
+		1C88FCC8759C4B28A9E45D1C /* Tema.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADD19E80E6DD4A67B64BF817 /* Tema.swift */; };
+		5FEAA05F93AC4281B7995875 /* BorcServisi.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AF7BB75D1A54F968B64F8E8 /* BorcServisi.swift */; };
+		BFD8B13A2EB24A83BF4E2DA9 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70755D88A1B4E3BBDEEB8AF /* RootView.swift */; };
+		1C19F261D31A42CEB9644F6F /* KurulumView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB38AC412A1A442C9853586B /* KurulumView.swift */; };
+		E30168A1BE24480F954CD5A4 /* AnaTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C54A831AB3149A7A294D536 /* AnaTabView.swift */; };
+		31B7A0E2F6EA4805ABAE97D1 /* AnaSayfaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9054F20BB98F40DCBD16DCF1 /* AnaSayfaView.swift */; };
+		F42D8C6A756249E092952389 /* VakitKartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B4AA501FD2477481C13053 /* VakitKartView.swift */; };
+		4CB2BBBA8A96495E880C660C /* VakitDetayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C8AAC4B8A84FC3B9F71DED /* VakitDetayView.swift */; };
+		50B992C78DB34EC881847443 /* NotlarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F86A79B7BB147E4BE4D469C /* NotlarView.swift */; };
+		1D2D7F3A88644E41882CAFA4 /* YeniNotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011B5E48DB1E463BB3602D2F /* YeniNotView.swift */; };
+		8852EBF4CF324CAB84B612CA /* GecmisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B69F3A33BA4D4DD5811F15B0 /* GecmisView.swift */; };
+		90123C18FD774B7289D2D279 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1FBDED7D2395470E928DDD27 /* Assets.xcassets */; };
+		304FF2794F3E4150A397BECF /* TopluEkleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323521D97DCB436CBC08AE8C /* TopluEkleView.swift */; };
+		49C436EB13D64062AEE61444 /* HizliAksiyonCubugu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51FCBAA2C714B76A17CA1C5 /* HizliAksiyonCubugu.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		68C2E6CAD5D44D2F974DFAC4 /* KazaNamaz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KazaNamaz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1102D3FA7B0347C3B5DD9E81 /* KazaNamazApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KazaNamazApp.swift; sourceTree = "<group>"; };
+		C5B4FCD103E846B9BD990CA1 /* Vakit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vakit.swift; sourceTree = "<group>"; };
+		84F77720496E4518B5D432AA /* KazaBorcu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KazaBorcu.swift; sourceTree = "<group>"; };
+		437BDDE2C3844E888F4BFEC8 /* NotKaydi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotKaydi.swift; sourceTree = "<group>"; };
+		A885757605544134B107DBD1 /* IslemKaydi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IslemKaydi.swift; sourceTree = "<group>"; };
+		ADD19E80E6DD4A67B64BF817 /* Tema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tema.swift; sourceTree = "<group>"; };
+		9AF7BB75D1A54F968B64F8E8 /* BorcServisi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BorcServisi.swift; sourceTree = "<group>"; };
+		D70755D88A1B4E3BBDEEB8AF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		DB38AC412A1A442C9853586B /* KurulumView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KurulumView.swift; sourceTree = "<group>"; };
+		8C54A831AB3149A7A294D536 /* AnaTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnaTabView.swift; sourceTree = "<group>"; };
+		9054F20BB98F40DCBD16DCF1 /* AnaSayfaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnaSayfaView.swift; sourceTree = "<group>"; };
+		57B4AA501FD2477481C13053 /* VakitKartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VakitKartView.swift; sourceTree = "<group>"; };
+		A0C8AAC4B8A84FC3B9F71DED /* VakitDetayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VakitDetayView.swift; sourceTree = "<group>"; };
+		3F86A79B7BB147E4BE4D469C /* NotlarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotlarView.swift; sourceTree = "<group>"; };
+		011B5E48DB1E463BB3602D2F /* YeniNotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YeniNotView.swift; sourceTree = "<group>"; };
+		B69F3A33BA4D4DD5811F15B0 /* GecmisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GecmisView.swift; sourceTree = "<group>"; };
+		1FBDED7D2395470E928DDD27 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		323521D97DCB436CBC08AE8C /* TopluEkleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopluEkleView.swift; sourceTree = "<group>"; };
+		D51FCBAA2C714B76A17CA1C5 /* HizliAksiyonCubugu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HizliAksiyonCubugu.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8BA06DD2707C49738CB7B650 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DA28596029C448459FE6137F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				68C2E6CAD5D44D2F974DFAC4 /* KazaNamaz.app */,
+			);
+			sourceTree = "<group>";
+		};
+		0D4817ECD6564303B4D287E7 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C5B4FCD103E846B9BD990CA1 /* Vakit.swift */,
+				84F77720496E4518B5D432AA /* KazaBorcu.swift */,
+				437BDDE2C3844E888F4BFEC8 /* NotKaydi.swift */,
+				A885757605544134B107DBD1 /* IslemKaydi.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E82A1EE3539E49B890D42BE1 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				ADD19E80E6DD4A67B64BF817 /* Tema.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		568DAE00DAA141ED8D4F6042 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9AF7BB75D1A54F968B64F8E8 /* BorcServisi.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A5699BC0307547598E6EC8B5 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D70755D88A1B4E3BBDEEB8AF /* RootView.swift */,
+				DB38AC412A1A442C9853586B /* KurulumView.swift */,
+				8C54A831AB3149A7A294D536 /* AnaTabView.swift */,
+				9054F20BB98F40DCBD16DCF1 /* AnaSayfaView.swift */,
+				57B4AA501FD2477481C13053 /* VakitKartView.swift */,
+				A0C8AAC4B8A84FC3B9F71DED /* VakitDetayView.swift */,
+				3F86A79B7BB147E4BE4D469C /* NotlarView.swift */,
+				011B5E48DB1E463BB3602D2F /* YeniNotView.swift */,
+				B69F3A33BA4D4DD5811F15B0 /* GecmisView.swift */,
+			
+				323521D97DCB436CBC08AE8C /* TopluEkleView.swift */,
+			
+				D51FCBAA2C714B76A17CA1C5 /* HizliAksiyonCubugu.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C1E5EFCB1E674DD28B65CB67 /* KazaNamaz */ = {
+			isa = PBXGroup;
+			children = (
+				1102D3FA7B0347C3B5DD9E81 /* KazaNamazApp.swift */,
+				0D4817ECD6564303B4D287E7 /* Models */,
+				E82A1EE3539E49B890D42BE1 /* Theme */,
+				568DAE00DAA141ED8D4F6042 /* Services */,
+				A5699BC0307547598E6EC8B5 /* Views */,
+				1FBDED7D2395470E928DDD27 /* Assets.xcassets */,
+			);
+			path = KazaNamaz;
+			sourceTree = "<group>";
+		};
+		3CF5FAE338A94D9D9F05623D /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				C1E5EFCB1E674DD28B65CB67 /* KazaNamaz */,
+				DA28596029C448459FE6137F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		093E6287AFC94D70BE2F0332 /* KazaNamaz */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DB1FC98BD7584C4699B2DC8A /* Build configuration list for PBXNativeTarget "KazaNamaz" */;
+			buildPhases = (
+				E2A47C094404410D80E87FED /* Sources */,
+				8BA06DD2707C49738CB7B650 /* Frameworks */,
+				A574E38D8CA84208830948C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KazaNamaz;
+			productName = KazaNamaz;
+			productReference = 68C2E6CAD5D44D2F974DFAC4 /* KazaNamaz.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		93D8208BD4DD458493B4DAB5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4E41B5B92A664C7A85FE6C3E /* Build configuration list for PBXProject "KazaNamaz" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				tr,
+			);
+			mainGroup = 3CF5FAE338A94D9D9F05623D;
+			productRefGroup = DA28596029C448459FE6137F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				093E6287AFC94D70BE2F0332 /* KazaNamaz */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A574E38D8CA84208830948C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90123C18FD774B7289D2D279 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E2A47C094404410D80E87FED /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70077D93658944B3BB57A23F /* KazaNamazApp.swift in Sources */,
+				5D68A38A7D024E10B1D71C93 /* Vakit.swift in Sources */,
+				6F7713DFE7D642F4B2202201 /* KazaBorcu.swift in Sources */,
+				79E1996CA0384EFFBE6EDD31 /* NotKaydi.swift in Sources */,
+				9FB2462649774D64805AC909 /* IslemKaydi.swift in Sources */,
+				1C88FCC8759C4B28A9E45D1C /* Tema.swift in Sources */,
+				5FEAA05F93AC4281B7995875 /* BorcServisi.swift in Sources */,
+				BFD8B13A2EB24A83BF4E2DA9 /* RootView.swift in Sources */,
+				1C19F261D31A42CEB9644F6F /* KurulumView.swift in Sources */,
+				E30168A1BE24480F954CD5A4 /* AnaTabView.swift in Sources */,
+				31B7A0E2F6EA4805ABAE97D1 /* AnaSayfaView.swift in Sources */,
+				F42D8C6A756249E092952389 /* VakitKartView.swift in Sources */,
+				4CB2BBBA8A96495E880C660C /* VakitDetayView.swift in Sources */,
+				50B992C78DB34EC881847443 /* NotlarView.swift in Sources */,
+				1D2D7F3A88644E41882CAFA4 /* YeniNotView.swift in Sources */,
+				8852EBF4CF324CAB84B612CA /* GecmisView.swift in Sources */,
+			
+				304FF2794F3E4150A397BECF /* TopluEkleView.swift in Sources */,
+			
+				49C436EB13D64062AEE61444 /* HizliAksiyonCubugu.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+
+/* Begin XCBuildConfiguration section */
+		9ACE4F4AEE9D4DB8AF56EE10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0F86DA149C8A4534910804F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BB7C688458F64D06B7921960 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Kaza Defteri";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kazadefteri.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D0B4872926334125ADC6353E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Kaza Defteri";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kazadefteri.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4E41B5B92A664C7A85FE6C3E /* Build configuration list for PBXProject "KazaNamaz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9ACE4F4AEE9D4DB8AF56EE10 /* Debug */,
+				0F86DA149C8A4534910804F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DB1FC98BD7584C4699B2DC8A /* Build configuration list for PBXNativeTarget "KazaNamaz" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB7C688458F64D06B7921960 /* Debug */,
+				D0B4872926334125ADC6353E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 93D8208BD4DD458493B4DAB5 /* Project object */;
+}
