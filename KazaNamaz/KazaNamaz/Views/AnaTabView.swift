@@ -17,6 +17,11 @@ struct AnaTabView: View {
                 .tabItem {
                     Label("Geçmiş", systemImage: "clock.arrow.circlepath")
                 }
+
+            AyarlarView()
+                .tabItem {
+                    Label("Ayarlar", systemImage: "gearshape.fill")
+                }
         }
     }
 }

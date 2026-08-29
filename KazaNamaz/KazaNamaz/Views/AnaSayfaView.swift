@@ -6,6 +6,7 @@ struct AnaSayfaView: View {
     @Query(sort: \KazaBorcu.vakitHam) private var borclar: [KazaBorcu]
     @State private var secilenVakit: Vakit?
     @State private var topluEkleAcik = false
+    @State private var topluKildimAcik = false
     @State private var gorunen = false
 
     private var sirali: [KazaBorcu] {
@@ -32,9 +33,20 @@ struct AnaSayfaView: View {
                             baslik: "Hepsini ekle",
                             altBaslik: "Bugünkü kazaları tek seferde kaydet",
                             ikon: "plus.rectangle.on.rectangle",
-                            renk: Tema.gül
+                            renk: Tema.gul
                         ) {
                             topluEkleAcik = true
+                        }
+                        .opacity(gorunen ? 1 : 0)
+                        .offset(y: gorunen ? 0 : 12)
+
+                        HizliAksiyonCubugu(
+                            baslik: "Toplu kıldım",
+                            altBaslik: "Gün sonu kıldığın vakitleri işaretle",
+                            ikon: "checkmark.rectangle.stack",
+                            renk: Tema.vurgu
+                        ) {
+                            topluKildimAcik = true
                         }
                         .opacity(gorunen ? 1 : 0)
                         .offset(y: gorunen ? 0 : 12)
@@ -59,26 +71,45 @@ struct AnaSayfaView: View {
             }
             .navigationTitle("Kaza Defteri")
             .navigationBarTitleDisplayMode(.large)
+            .temaNavigasyon()
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
-                    Button {
-                        topluEkleAcik = true
+                    Menu {
+                        Button {
+                            topluKildimAcik = true
+                        } label: {
+                            Label("Toplu kıldım", systemImage: "checkmark.circle")
+                        }
+                        Button {
+                            topluEkleAcik = true
+                        } label: {
+                            Label("Hepsini ekle", systemImage: "plus.circle")
+                        }
                     } label: {
-                        Image(systemName: "plus")
+                        Image(systemName: "ellipsis.circle")
+                            .foregroundStyle(Tema.vurgu)
                     }
-                    .accessibilityLabel("Hepsini ekle")
+                    .accessibilityLabel("Hızlı işlemler")
                 }
             }
             .sheet(item: $secilenVakit) { vakit in
                 if let borc = borclar.first(where: { $0.vakit == vakit }) {
                     VakitDetayView(borc: borc)
                         .presentationDetents([.medium, .large])
+                        .temaSheet()
                 }
             }
             .sheet(isPresented: $topluEkleAcik) {
                 TopluEkleView()
                     .presentationDetents([.large])
                     .presentationDragIndicator(.visible)
+                    .temaSheet()
+            }
+            .sheet(isPresented: $topluKildimAcik) {
+                TopluKildimView()
+                    .presentationDetents([.large])
+                    .presentationDragIndicator(.visible)
+                    .temaSheet()
             }
             .onAppear {
                 withAnimation(.easeOut(duration: 0.55)) {
@@ -91,8 +122,8 @@ struct AnaSayfaView: View {
     private var ozetKart: some View {
         VStack(alignment: .leading, spacing: 14) {
             Text("Kalan toplam")
-                .font(.subheadline)
-                .foregroundStyle(Tema.soluk)
+                .font(Tema.etiketFont)
+                .foregroundStyle(Tema.metinIkincil)
 
             Text(toplam.formatted())
                 .font(.system(size: 44, weight: .semibold, design: .serif))
@@ -104,20 +135,20 @@ struct AnaSayfaView: View {
 
             HStack {
                 Text("%\(Int(ilerleme * 100)) tamamlandı")
-                    .font(.footnote)
-                    .foregroundStyle(Tema.soluk)
+                    .font(Tema.dipnotFont)
+                    .foregroundStyle(Tema.metinIkincil)
                 Spacer()
                 Text("\(BorcServisi.toplamBaslangic(borclar).formatted()) başlangıç")
-                    .font(.footnote)
-                    .foregroundStyle(Tema.soluk)
+                    .font(Tema.dipnotFont)
+                    .foregroundStyle(Tema.metinIkincil)
             }
         }
         .padding(22)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .temaKart(padding: 22, kose: Tema.Kose.xl)
         .overlay {
-            RoundedRectangle(cornerRadius: 28, style: .continuous)
-                .strokeBorder(Tema.altin.opacity(0.25), lineWidth: 1)
+            RoundedRectangle(cornerRadius: Tema.Kose.xl, style: .continuous)
+                .strokeBorder(Tema.altin.opacity(0.3), lineWidth: 1)
         }
     }
 }

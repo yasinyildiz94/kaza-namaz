@@ -1,0 +1,27 @@
+---
+description: Kaza Namazı iOS proje yapısı ve geliştirme kuralları
+alwaysApply: true
+---
+
+# Proje Yapısı
+
+```
+KazaNamaz/
+├── Models/       # SwiftData modelleri
+├── Services/     # İş mantığı (BorcServisi)
+├── Theme/        # Tema, renkler, bileşenler
+├── Views/        # Ekranlar
+└── Assets.xcassets
+```
+
+## Kurallar
+- SwiftUI + SwiftData, iOS 17+, tek light tema.
+- İş mantığı View'da değil `Services/` içinde.
+- Yeni ekran: önce tema bileşenlerini kullan, özel stil yazma.
+- Türkçe UI metinleri; kod İngilizce/Türkçe karışık mevcut convention.
+- Bundle ID: `com.kazadefteri.app`
+
+## Tema dosyaları
+- `Theme/Tema.swift` — renk, font, modifier
+- `Theme/TemaBilesenleri.swift` — yeniden kullanılabilir UI
+- `docs/DESIGN_SYSTEM.md` — tasarım referansı

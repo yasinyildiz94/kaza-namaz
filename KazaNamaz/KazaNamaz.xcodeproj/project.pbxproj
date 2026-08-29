@@ -25,6 +25,9 @@
 		90123C18FD774B7289D2D279 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1FBDED7D2395470E928DDD27 /* Assets.xcassets */; };
 		304FF2794F3E4150A397BECF /* TopluEkleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 323521D97DCB436CBC08AE8C /* TopluEkleView.swift */; };
 		49C436EB13D64062AEE61444 /* HizliAksiyonCubugu.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51FCBAA2C714B76A17CA1C5 /* HizliAksiyonCubugu.swift */; };
+		8D60C38A25B34F81A4829D9B /* TemaBilesenleri.swift in Sources */ = {isa = PBXBuildFile; fileRef = B47BA05DBEF346389D7BF0BB /* TemaBilesenleri.swift */; };
+		229658D4555D4C529FB89C43 /* AyarlarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08EC48AF40041FA980482BD /* AyarlarView.swift */; };
+		9C15428054BB40B9B622EE97 /* TopluKildimView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B5B18DBBFE9409EAFC4664F /* TopluKildimView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -48,6 +51,9 @@
 		1FBDED7D2395470E928DDD27 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		323521D97DCB436CBC08AE8C /* TopluEkleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopluEkleView.swift; sourceTree = "<group>"; };
 		D51FCBAA2C714B76A17CA1C5 /* HizliAksiyonCubugu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HizliAksiyonCubugu.swift; sourceTree = "<group>"; };
+		B47BA05DBEF346389D7BF0BB /* TemaBilesenleri.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemaBilesenleri.swift; sourceTree = "<group>"; };
+		F08EC48AF40041FA980482BD /* AyarlarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AyarlarView.swift; sourceTree = "<group>"; };
+		2B5B18DBBFE9409EAFC4664F /* TopluKildimView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopluKildimView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -83,6 +89,8 @@
 			isa = PBXGroup;
 			children = (
 				ADD19E80E6DD4A67B64BF817 /* Tema.swift */,
+			
+				B47BA05DBEF346389D7BF0BB /* TemaBilesenleri.swift */,
 			);
 			path = Theme;
 			sourceTree = "<group>";
@@ -111,6 +119,10 @@
 				323521D97DCB436CBC08AE8C /* TopluEkleView.swift */,
 			
 				D51FCBAA2C714B76A17CA1C5 /* HizliAksiyonCubugu.swift */,
+			
+				F08EC48AF40041FA980482BD /* AyarlarView.swift */,
+			
+				2B5B18DBBFE9409EAFC4664F /* TopluKildimView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -221,6 +233,12 @@
 				304FF2794F3E4150A397BECF /* TopluEkleView.swift in Sources */,
 			
 				49C436EB13D64062AEE61444 /* HizliAksiyonCubugu.swift in Sources */,
+			
+				8D60C38A25B34F81A4829D9B /* TemaBilesenleri.swift in Sources */,
+			
+				229658D4555D4C529FB89C43 /* AyarlarView.swift in Sources */,
+			
+				9C15428054BB40B9B622EE97 /* TopluKildimView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -268,7 +286,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = TYS8589RQ4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Kaza Defteri";
@@ -297,7 +315,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
+				DEVELOPMENT_TEAM = TYS8589RQ4;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Kaza Defteri";

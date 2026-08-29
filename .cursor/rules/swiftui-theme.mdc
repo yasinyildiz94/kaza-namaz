@@ -1,0 +1,37 @@
+---
+description: Kaza Namazı iOS uygulaması SwiftUI tema ve erişilebilirlik kuralları
+globs: KazaNamaz/**/*.swift
+alwaysApply: false
+---
+
+# SwiftUI Tema Kuralları
+
+## Renk kullanımı
+- Tüm metinler `Tema.metin`, `Tema.metinIkincil` veya `Tema.metinSoluk` kullanmalı.
+- `.secondary`, `.tertiary`, `.ultraThinMaterial` kullanma — kontrast kaybına yol açar.
+- Kart arka planı: `Tema.yuzey` (opak beyaz). Material/blur yasak.
+
+## Form ve sheet
+- Sheet/modal ekranlarda `Form` yerine `ScrollView` + `temaKart()` tercih et.
+- Her sheet'e `.temaSheet()` ekle (light mode zorunlu).
+- TextField'lara `.temaMetinGiris()` veya `TemaMetinAlani` kullan.
+
+## Navigasyon
+- `NavigationStack` üzerine `.temaNavigasyon()` ekle.
+- Toolbar butonları `.foregroundStyle(Tema.vurgu)` ile renklendir.
+
+## Bileşenler
+- Yeni UI parçaları `Theme/TemaBilesenleri.swift` içindeki bileşenleri genişlet.
+- Spacing: `Tema.Bosluk.*`, köşe: `Tema.Kose.*`.
+
+## Örnek
+
+```swift
+// ❌ Kötü
+.background(.ultraThinMaterial)
+TextField("...", text: $x)
+
+// ✅ İyi
+.temaKart()
+TemaMetinAlani(placeholder: "...", metin: $x)
+```

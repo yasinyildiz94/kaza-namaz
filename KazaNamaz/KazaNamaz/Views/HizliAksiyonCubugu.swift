@@ -25,22 +25,22 @@ struct HizliAksiyonCubugu: View {
                         .foregroundStyle(Tema.metin)
                     Text(altBaslik)
                         .font(.caption)
-                        .foregroundStyle(Tema.soluk)
+                        .foregroundStyle(Tema.metinIkincil)
                 }
 
                 Spacer()
 
                 Image(systemName: "chevron.right")
                     .font(.caption.weight(.bold))
-                    .foregroundStyle(Tema.soluk)
+                    .foregroundStyle(Tema.metinSoluk)
             }
-            .padding(16)
-            .background(Tema.kart, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+            .padding(Tema.Bosluk.md)
+            .background(Tema.yuzey, in: RoundedRectangle(cornerRadius: Tema.Kose.lg, style: .continuous))
             .overlay {
-                RoundedRectangle(cornerRadius: 22, style: .continuous)
-                    .strokeBorder(renk.opacity(0.18), lineWidth: 1)
+                RoundedRectangle(cornerRadius: Tema.Kose.lg, style: .continuous)
+                    .strokeBorder(renk.opacity(0.25), lineWidth: 1)
             }
-            .shadow(color: renk.opacity(0.08), radius: 10, y: 4)
+            .shadow(color: renk.opacity(0.06), radius: 8, y: 3)
         }
         .buttonStyle(.plain)
     }

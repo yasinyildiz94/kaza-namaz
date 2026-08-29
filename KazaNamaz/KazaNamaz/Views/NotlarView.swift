@@ -25,6 +25,7 @@ struct NotlarView: View {
                                     HStack {
                                         Text(not.baslik.isEmpty ? "Not" : not.baslik)
                                             .font(.headline)
+                                            .foregroundStyle(Tema.metin)
                                         Spacer()
                                         if let vakit = not.vakit {
                                             Text(vakit.baslik)
@@ -37,11 +38,11 @@ struct NotlarView: View {
                                     if !not.icerik.isEmpty {
                                         Text(not.icerik)
                                             .font(.body)
-                                            .foregroundStyle(.secondary)
+                                            .foregroundStyle(Tema.metinIkincil)
                                     }
                                     Text(not.tarih.formatted(date: .abbreviated, time: .shortened))
                                         .font(.caption)
-                                        .foregroundStyle(.tertiary)
+                                        .foregroundStyle(Tema.metinSoluk)
                                 }
                                 .padding(.vertical, 4)
                                 .listRowBackground(Tema.kart)
@@ -53,17 +54,20 @@ struct NotlarView: View {
                 }
             }
             .navigationTitle("Notlar")
+            .temaNavigasyon()
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
                     Button {
                         yeniNotAcik = true
                     } label: {
                         Image(systemName: "plus")
+                            .foregroundStyle(Tema.vurgu)
                     }
                 }
             }
             .sheet(isPresented: $yeniNotAcik) {
                 YeniNotView()
+                    .temaSheet()
             }
         }
     }

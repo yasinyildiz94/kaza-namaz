@@ -12,67 +12,98 @@ struct VakitDetayView: View {
 
     var body: some View {
         NavigationStack {
-            Form {
-                Section {
-                    HStack {
-                        VStack(alignment: .leading, spacing: 4) {
-                            Text(borc.vakit.baslik)
-                                .font(Tema.altBaslikFont)
-                            Text(borc.vakit.aciklama)
-                                .font(.footnote)
-                                .foregroundStyle(.secondary)
+            ZStack {
+                ArkaPlanGradient()
+
+                ScrollView {
+                    VStack(alignment: .leading, spacing: Tema.Bosluk.lg) {
+                        // Kalan borç
+                        VStack(alignment: .leading, spacing: Tema.Bosluk.sm) {
+                            TemaBolumBasligi(baslik: "Kalan borç")
+                            HStack {
+                                VStack(alignment: .leading, spacing: 4) {
+                                    Text(borc.vakit.baslik)
+                                        .font(Tema.altBaslikFont)
+                                        .foregroundStyle(Tema.metin)
+                                    Text(borc.vakit.aciklama)
+                                        .font(Tema.dipnotFont)
+                                        .foregroundStyle(Tema.metinIkincil)
+                                }
+                                Spacer()
+                                Text(borc.kalan.formatted())
+                                    .font(.system(size: 36, weight: .bold, design: .rounded))
+                                    .foregroundStyle(borc.vakit.renk)
+                                    .contentTransition(.numericText())
+                            }
                         }
-                        Spacer()
-                        Text(borc.kalan.formatted())
-                            .font(.system(size: 36, weight: .bold, design: .rounded))
-                            .foregroundStyle(borc.vakit.renk)
-                            .contentTransition(.numericText())
-                    }
-                    .listRowBackground(borc.vakit.renk.opacity(0.08))
-                } header: {
-                    Text("Kalan borç")
-                }
+                        .temaKart()
+                        .background {
+                            RoundedRectangle(cornerRadius: Tema.Kose.lg, style: .continuous)
+                                .fill(borc.vakit.renk.opacity(0.06))
+                        }
 
-                Section {
-                    Stepper(value: $miktar, in: 1...100) {
-                        Text(miktar == 1 ? "1 vakit (varsayılan)" : "\(miktar) vakit")
-                    }
-                } header: {
-                    Text("Miktar")
-                } footer: {
-                    Text("Yeni kaza ve kıldım işlemleri bu miktarı kullanır.")
-                }
+                        // Miktar
+                        VStack(alignment: .leading, spacing: Tema.Bosluk.sm) {
+                            TemaBolumBasligi(
+                                baslik: "Miktar",
+                                alt: "Yeni kaza ve kıldım işlemleri bu miktarı kullanır."
+                            )
+                            TemaStepperSatiri(
+                                etiket: miktar == 1 ? "1 vakit (varsayılan)" : "\(miktar) vakit",
+                                deger: $miktar,
+                                aralik: 1...100
+                            )
+                        }
+                        .temaKart(padding: Tema.Bosluk.lg)
 
-                Section("İşlem") {
-                    Button {
-                        isle(-miktar, aciklama: "Kılındı")
-                    } label: {
-                        Label(miktar == 1 ? "Kıldım" : "\(miktar) kıldım", systemImage: "checkmark.circle.fill")
-                    }
-                    .tint(Tema.vurgu)
-                    .disabled(borc.kalan == 0)
+                        // İşlemler
+                        VStack(alignment: .leading, spacing: Tema.Bosluk.sm) {
+                            TemaBolumBasligi(baslik: "İşlem")
+                            VStack(spacing: Tema.Bosluk.sm) {
+                                TemaIslemSatiri(
+                                    baslik: miktar == 1 ? "Kıldım" : "\(miktar) kıldım",
+                                    ikon: "checkmark.circle.fill",
+                                    renk: Tema.basari,
+                                    devreDisi: borc.kalan == 0
+                                ) {
+                                    isle(-miktar, aciklama: "Kılındı")
+                                }
+                                TemaIslemSatiri(
+                                    baslik: miktar == 1 ? "Yeni kaza ekle" : "\(miktar) yeni kaza ekle",
+                                    ikon: "plus.circle.fill",
+                                    renk: Tema.gul
+                                ) {
+                                    isle(miktar, aciklama: "Yeni kaza")
+                                }
+                            }
+                        }
+                        .temaKart(padding: Tema.Bosluk.lg)
 
-                    Button {
-                        isle(miktar, aciklama: "Yeni kaza")
-                    } label: {
-                        Label(miktar == 1 ? "Yeni kaza ekle" : "\(miktar) yeni kaza ekle", systemImage: "plus.circle.fill")
+                        // Not
+                        VStack(alignment: .leading, spacing: Tema.Bosluk.sm) {
+                            TemaBolumBasligi(baslik: "Not (isteğe bağlı)")
+                            TemaToggleSatiri(baslik: "Not kaydet", acik: $notKaydet)
+                            if notKaydet {
+                                TemaMetinAlani(
+                                    placeholder: "Örn. bugün 3 sabah kaza kıldım",
+                                    metin: $notMetni,
+                                    cokSatir: true
+                                )
+                            }
+                        }
+                        .temaKart(padding: Tema.Bosluk.lg)
                     }
-                    .tint(Tema.gül)
-                }
-
-                Section("Bu işleme not ekle (isteğe bağlı)") {
-                    Toggle("Not kaydet", isOn: $notKaydet)
-                    if notKaydet {
-                        TextField("Örn. bugün 3 sabah kaza kıldım", text: $notMetni, axis: .vertical)
-                            .lineLimit(3...6)
-                    }
+                    .padding(Tema.Bosluk.lg)
                 }
             }
             .navigationTitle(borc.vakit.baslik)
             .navigationBarTitleDisplayMode(.inline)
+            .temaNavigasyon()
+            .temaSheet()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Kapat") { dismiss() }
+                        .foregroundStyle(Tema.vurgu)
                 }
             }
         }

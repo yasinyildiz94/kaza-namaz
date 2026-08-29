@@ -50,4 +50,18 @@ enum BorcServisi {
         let kalan = Double(toplamKalan(borclar))
         return (baslangic - kalan) / baslangic
     }
+
+    /// Yanlış başlangıç girişi için defteri temizler; kurulum ekranına dönülür.
+    static func defteriSifirla(context: ModelContext, notlariDaSil: Bool = true) {
+        if let borclar = try? context.fetch(FetchDescriptor<KazaBorcu>()) {
+            for borc in borclar { context.delete(borc) }
+        }
+        if let islemler = try? context.fetch(FetchDescriptor<IslemKaydi>()) {
+            for islem in islemler { context.delete(islem) }
+        }
+        if notlariDaSil, let notlar = try? context.fetch(FetchDescriptor<NotKaydi>()) {
+            for not in notlar { context.delete(not) }
+        }
+        try? context.save()
+    }
 }

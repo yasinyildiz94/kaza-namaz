@@ -9,30 +9,55 @@ struct YeniNotView: View {
     @State private var icerik = ""
     @State private var vakit: Vakit?
 
+    private var kaydedilebilir: Bool {
+        !baslik.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+        || !icerik.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+    }
+
     var body: some View {
         NavigationStack {
-            Form {
-                Section("Başlık") {
-                    TextField("Örn. Bugünkü niyet", text: $baslik)
-                }
-                Section("Not") {
-                    TextField("Yazmaya başla…", text: $icerik, axis: .vertical)
-                        .lineLimit(5...12)
-                }
-                Section("İlgili vakit (isteğe bağlı)") {
-                    Picker("Vakit", selection: $vakit) {
-                        Text("Yok").tag(Optional<Vakit>.none)
-                        ForEach(Vakit.allCases) { v in
-                            Text(v.baslik).tag(Optional(v))
+            ZStack {
+                ArkaPlanGradient()
+
+                ScrollView {
+                    VStack(alignment: .leading, spacing: Tema.Bosluk.lg) {
+                        VStack(alignment: .leading, spacing: Tema.Bosluk.sm) {
+                            TemaBolumBasligi(baslik: "Başlık")
+                            TemaMetinAlani(placeholder: "Örn. Bugünkü niyet", metin: $baslik)
                         }
+                        .temaKart(padding: Tema.Bosluk.lg)
+
+                        VStack(alignment: .leading, spacing: Tema.Bosluk.sm) {
+                            TemaBolumBasligi(baslik: "Not")
+                            TemaMetinAlani(placeholder: "Yazmaya başla…", metin: $icerik, cokSatir: true)
+                        }
+                        .temaKart(padding: Tema.Bosluk.lg)
+
+                        VStack(alignment: .leading, spacing: Tema.Bosluk.sm) {
+                            TemaBolumBasligi(baslik: "İlgili vakit (isteğe bağlı)")
+                            Picker("Vakit", selection: $vakit) {
+                                Text("Yok").tag(Optional<Vakit>.none)
+                                ForEach(Vakit.allCases) { v in
+                                    Text(v.baslik).tag(Optional(v))
+                                }
+                            }
+                            .pickerStyle(.menu)
+                            .foregroundStyle(Tema.metin)
+                            .tint(Tema.vurgu)
+                        }
+                        .temaKart(padding: Tema.Bosluk.lg)
                     }
+                    .padding(Tema.Bosluk.lg)
                 }
             }
             .navigationTitle("Yeni Not")
             .navigationBarTitleDisplayMode(.inline)
+            .temaNavigasyon()
+            .temaSheet()
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("Vazgeç") { dismiss() }
+                        .foregroundStyle(Tema.vurgu)
                 }
                 ToolbarItem(placement: .confirmationAction) {
                     Button("Kaydet") {
@@ -44,8 +69,8 @@ struct YeniNotView: View {
                         context.insert(not)
                         dismiss()
                     }
-                    .disabled(baslik.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
-                              && icerik.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
+                    .foregroundStyle(kaydedilebilir ? Tema.vurgu : Tema.metinSoluk)
+                    .disabled(!kaydedilebilir)
                 }
             }
         }

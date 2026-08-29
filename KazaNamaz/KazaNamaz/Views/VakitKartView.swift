@@ -17,7 +17,7 @@ struct VakitKartView: View {
                     Spacer()
                     Image(systemName: "chevron.right")
                         .font(.caption.weight(.semibold))
-                        .foregroundStyle(Tema.soluk)
+                        .foregroundStyle(Tema.metinIkincil)
                 }
 
                 Text(borc.kalan.formatted())
@@ -27,12 +27,16 @@ struct VakitKartView: View {
 
                 Text(borc.vakit.aciklama)
                     .font(.caption)
-                    .foregroundStyle(Tema.soluk)
+                    .foregroundStyle(Tema.metinIkincil)
             }
-            .padding(16)
+            .padding(Tema.Bosluk.md)
             .frame(maxWidth: .infinity, minHeight: 130, alignment: .topLeading)
-            .background(Tema.kart, in: RoundedRectangle(cornerRadius: 22, style: .continuous))
-            .shadow(color: borc.vakit.renk.opacity(0.12), radius: 12, y: 6)
+            .background(Tema.yuzey, in: RoundedRectangle(cornerRadius: Tema.Kose.lg, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: Tema.Kose.lg, style: .continuous)
+                    .strokeBorder(Tema.girisCerceve.opacity(0.6), lineWidth: 1)
+            }
+            .shadow(color: borc.vakit.renk.opacity(0.10), radius: 8, y: 4)
         }
         .buttonStyle(.plain)
     }

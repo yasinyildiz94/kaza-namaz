@@ -26,9 +26,10 @@ struct GecmisView: View {
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text("\(islem.vakit.baslik) · \(islem.aciklama.isEmpty ? (islem.miktar > 0 ? "Eklendi" : "Kılındı") : islem.aciklama)")
                                         .font(.headline)
+                                        .foregroundStyle(Tema.metin)
                                     Text(islem.tarih.formatted(date: .abbreviated, time: .shortened))
                                         .font(.caption)
-                                        .foregroundStyle(.secondary)
+                                        .foregroundStyle(Tema.metinIkincil)
                                 }
 
                                 Spacer()
@@ -44,6 +45,7 @@ struct GecmisView: View {
                 }
             }
             .navigationTitle("Geçmiş")
+            .temaNavigasyon()
         }
     }
 }
